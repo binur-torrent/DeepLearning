@@ -1,0 +1,28 @@
+# Deep Learning Project
+
+## Team Information
+
+| Field        | Details                                        |
+| ------------ | ---------------------------------------------- |
+| Team Name    | Asian Ninjas                                   |
+| Group        | CS-2427                                        |
+| Team Members | Balmukhamed Binur, Yerkin Olzhas               |
+| Student IDs  | 240876, 241620                                 |
+| Emails       | 240876@astanait.edu.kz, 241620@astanait.edu.kz |
+
+## Project Description
+
+This repository contains the implementation and research materials for our Deep Learning course project.
+
+The project aims to apply deep learning techniques to solve a selected problems in cybersecurity and computer science.
+
+## Team
+
+**Asian Ninjas**
+
+- Balmukhamed Binur
+- Yerkin Olzhas
+
+---
+
+_Astana IT University — CS-2427_
