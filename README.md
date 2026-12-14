@@ -6,9 +6,9 @@
 | ------------ | ---------------------------------------------- |
 | Team Name    | Asian Ninjas                                   |
 | Group        | CS-2427                                        |
-| Team Members | Balmukhamed Binur, Yerkin Olzhas               |
+| Team Members | Balmukhamed Binur, Yerkin Olzhas, Sansyzbaeva Aruzhan               |
 | Student IDs  | 240876, 241620                                 |
-| Emails       | 240876@astanait.edu.kz, 241620@astanait.edu.kz |
+| Emails       | 240876@astanait.edu.kz, 241620@astanait.edu.kz, 241134@astanait.edu.kz |
 
 ## Project Description
 
