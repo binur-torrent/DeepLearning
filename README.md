@@ -7,7 +7,7 @@
 | Team Name    | Asian Ninjas                                   |
 | Group        | CS-2427                                        |
 | Team Members | Balmukhamed Binur, Yerkin Olzhas, Sansyzbaeva Aruzhan               |
-| Student IDs  | 240876, 241620                                 |
+| Student IDs  | 240876, 241620, 241134                                 |
 | Emails       | 240876@astanait.edu.kz, 241620@astanait.edu.kz, 241134@astanait.edu.kz |
 
 ## Project Description
@@ -22,6 +22,7 @@ The project aims to apply deep learning techniques to solve a selected problems 
 
 - Balmukhamed Binur
 - Yerkin Olzhas
+- Sansyzbaeva Aruzhan
 
 ---
 
