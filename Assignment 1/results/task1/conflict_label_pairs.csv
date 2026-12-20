@@ -1,0 +1,5 @@
+Label,groups
+BENIGN | PortScan,564
+BENIGN | DoS Hulk,150
+BENIGN | DDoS,3
+BENIGN | DoS slowloris,2

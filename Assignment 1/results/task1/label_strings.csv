@@ -1,0 +1,16 @@
+label_repr,broken
+'BENIGN',False
+'Bot',False
+'DDoS',False
+'DoS GoldenEye',False
+'DoS Hulk',False
+'DoS Slowhttptest',False
+'DoS slowloris',False
+'FTP-Patator',False
+'Heartbleed',False
+'Infiltration',False
+'PortScan',False
+'SSH-Patator',False
+'Web Attack ï¿½ Brute Force',True
+'Web Attack ï¿½ Sql Injection',True
+'Web Attack ï¿½ XSS',True

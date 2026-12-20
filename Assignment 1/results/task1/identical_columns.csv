@@ -1,0 +1,8 @@
+column_a,column_b
+Total Fwd Packets,Subflow Fwd Packets
+Total Backward Packets,Subflow Bwd Packets
+Fwd Packet Length Mean,Avg Fwd Segment Size
+Bwd Packet Length Mean,Avg Bwd Segment Size
+Fwd PSH Flags,SYN Flag Count
+Fwd URG Flags,CWE Flag Count
+Fwd Header Length,Fwd Header Length.1

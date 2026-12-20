@@ -1,0 +1,247 @@
+Files found: 8
+Seed: 42 | pandas 3.1.2 | numpy 2.5.5
+  Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 225,745 rows
+  Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 286,467 rows
+  Friday-WorkingHours-Morning.pcap_ISCX.csv: 191,033 rows
+  Monday-WorkingHours.pcap_ISCX.csv: 529,918 rows
+  Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv: 288,602 rows
+  Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv: 170,366 rows
+  Tuesday-WorkingHours.pcap_ISCX.csv: 445,909 rows
+  Wednesday-workingHours.pcap_ISCX.csv: 692,703 rows
+
+Rows: 2,830,743 | Features: 78
+Memory: 0.89 GB
+
+=== Label distribution per day and label ===
+                                              day                         Label    rows
+0              Friday-WorkingHours-Afternoon-DDos                        BENIGN   97718
+1              Friday-WorkingHours-Afternoon-DDos                          DDoS  128027
+2          Friday-WorkingHours-Afternoon-PortScan                        BENIGN  127537
+3          Friday-WorkingHours-Afternoon-PortScan                      PortScan  158930
+4                     Friday-WorkingHours-Morning                        BENIGN  189067
+5                     Friday-WorkingHours-Morning                           Bot    1966
+6                             Monday-WorkingHours                        BENIGN  529918
+7   Thursday-WorkingHours-Afternoon-Infilteration                        BENIGN  288566
+8   Thursday-WorkingHours-Afternoon-Infilteration                  Infiltration      36
+9        Thursday-WorkingHours-Morning-WebAttacks                        BENIGN  168186
+10       Thursday-WorkingHours-Morning-WebAttacks    Web Attack ï¿½ Brute Force    1507
+11       Thursday-WorkingHours-Morning-WebAttacks  Web Attack ï¿½ Sql Injection      21
+12       Thursday-WorkingHours-Morning-WebAttacks            Web Attack ï¿½ XSS     652
+13                           Tuesday-WorkingHours                        BENIGN  432074
+14                           Tuesday-WorkingHours                   FTP-Patator    7938
+15                           Tuesday-WorkingHours                   SSH-Patator    5897
+16                         Wednesday-workingHours                        BENIGN  440031
+17                         Wednesday-workingHours                 DoS GoldenEye   10293
+18                         Wednesday-workingHours                      DoS Hulk  231073
+19                         Wednesday-workingHours              DoS Slowhttptest    5499
+20                         Wednesday-workingHours                 DoS slowloris    5796
+21                         Wednesday-workingHours                    Heartbleed      11
+
+=== Benign vs attack per day ===
+                                                 rows  attacks  benign  attack_%
+day                                                                             
+Friday-WorkingHours-Afternoon-DDos             225745   128027   97718     56.71
+Friday-WorkingHours-Afternoon-PortScan         286467   158930  127537     55.48
+Friday-WorkingHours-Morning                    191033     1966  189067      1.03
+Monday-WorkingHours                            529918        0  529918      0.00
+Thursday-WorkingHours-Afternoon-Infilteration  288602       36  288566      0.01
+Thursday-WorkingHours-Morning-WebAttacks       170366     2180  168186      1.28
+Tuesday-WorkingHours                           445909    13835  432074      3.10
+Wednesday-workingHours                         692703   252672  440031     36.48
+[saved] results/task1/attack_share_per_day.csv
+
+=== Rows per attack label ===
+                                 rows  percent
+Label                                         
+BENIGN                        2273097  80.3004
+DoS Hulk                       231073   8.1630
+PortScan                       158930   5.6144
+DDoS                           128027   4.5227
+DoS GoldenEye                   10293   0.3636
+FTP-Patator                      7938   0.2804
+SSH-Patator                      5897   0.2083
+DoS slowloris                    5796   0.2048
+DoS Slowhttptest                 5499   0.1943
+Bot                              1966   0.0695
+Web Attack ï¿½ Brute Force       1507   0.0532
+Web Attack ï¿½ XSS                652   0.0230
+Infiltration                       36   0.0013
+Web Attack ï¿½ Sql Injection       21   0.0007
+Heartbleed                         11   0.0004
+[saved] results/task1/label_counts.csv
+[saved] results/task1/label_distribution_per_day.png
+
+Exact duplicate rows (extra copies): 331,200 = 11.70% of all rows
+
+=== Duplicates per label ===
+                            duplicate rows
+Label                                     
+BENIGN                              199417
+PortScan                             68111
+DoS Hulk                             58224
+SSH-Patator                           2678
+FTP-Patator                           2005
+DoS slowloris                          422
+DoS Slowhttptest                       271
+Web Attack ï¿½ Brute Force              37
+Bot                                     13
+DDoS                                    11
+DoS GoldenEye                           11
+
+=== Duplicates per day ===
+                                               duplicate rows
+day                                                          
+Wednesday-workingHours                                 105830
+Friday-WorkingHours-Afternoon-PortScan                  73878
+Thursday-WorkingHours-Afternoon-Infilteration           45988
+Tuesday-WorkingHours                                    39228
+Monday-WorkingHours                                     36991
+Thursday-WorkingHours-Morning-WebAttacks                15799
+Friday-WorkingHours-Morning                             10853
+Friday-WorkingHours-Afternoon-DDos                       2633
+[saved] results/task1/duplicates_per_label.csv
+[saved] results/task1/duplicates_per_day.csv
+
+Conflicting groups: 719 | rows involved: 7,144
+
+=== Rows in conflicting groups, per label ===
+               rows
+Label              
+DoS Hulk       5317
+PortScan       1053
+BENIGN          766
+DDoS              6
+DoS slowloris     2
+[saved] results/task1/conflicts_per_label.csv
+
+=== Most common label conflicts (top 10) ===
+                        groups
+Label                         
+BENIGN | PortScan          564
+BENIGN | DoS Hulk          150
+BENIGN | DDoS                3
+BENIGN | DoS slowloris       2
+[saved] results/task1/conflict_label_pairs.csv
+
+=== NaN / Infinity per column ===
+                 NaN   Inf
+Flow Bytes/s    1358  1509
+Flow Packets/s     0  2867
+[saved] results/task1/nan_inf_per_column.csv
+
+Rows with NaN or Inf: 2,867
+
+=== Rows with NaN/Inf per day ===
+                                               rows
+day                                                
+Wednesday-workingHours                         1297
+Monday-WorkingHours                             437
+Friday-WorkingHours-Afternoon-PortScan          371
+Tuesday-WorkingHours                            264
+Thursday-WorkingHours-Afternoon-Infilteration   207
+Thursday-WorkingHours-Morning-WebAttacks        135
+Friday-WorkingHours-Morning                     122
+Friday-WorkingHours-Afternoon-DDos               34
+
+=== Rows with NaN/Inf per label ===
+             rows
+Label            
+BENIGN       1777
+DoS Hulk      949
+PortScan      126
+Bot            10
+FTP-Patator     3
+DDoS            2
+[saved] results/task1/nan_inf_rows_per_day.csv
+[saved] results/task1/nan_inf_rows_per_label.csv
+
+=== Negative values per column (all columns) ===
+                         negative values
+Flow Duration                        115
+Flow Bytes/s                          85
+Flow Packets/s                       115
+Flow IAT Mean                        115
+Flow IAT Max                         115
+Flow IAT Min                        2891
+Fwd IAT Min                           17
+Fwd Header Length                     35
+Bwd Header Length                     22
+Fwd Header Length.1                   35
+Init_Win_bytes_forward           1001189
+Init_Win_bytes_backward          1441552
+min_seg_size_forward                  35
+[saved] results/task1/negative_values_per_column.csv
+
+Impossible-negative columns: ['Flow Duration', 'Flow Bytes/s', 'Flow Packets/s', 'Flow IAT Mean', 'Flow IAT Max', 'Flow IAT Min', 'Fwd IAT Min', 'Fwd Header Length', 'Bwd Header Length', 'Fwd Header Length.1']
+Negative values in those columns: 3,545 in 2,926 rows
+
+=== Rows with impossible negatives per day ===
+                                               rows
+day                                                
+Wednesday-workingHours                          750
+Monday-WorkingHours                             535
+Tuesday-WorkingHours                            516
+Thursday-WorkingHours-Afternoon-Infilteration   353
+Thursday-WorkingHours-Morning-WebAttacks        263
+Friday-WorkingHours-Morning                     225
+Friday-WorkingHours-Afternoon-PortScan          176
+Friday-WorkingHours-Afternoon-DDos              108
+
+=== Rows with impossible negatives per label ===
+               rows
+Label              
+BENIGN         2732
+DoS Hulk        159
+DDoS             19
+DoS GoldenEye     5
+FTP-Patator       4
+Heartbleed        4
+SSH-Patator       2
+Infiltration      1
+[saved] results/task1/negatives_rows_per_day.csv
+[saved] results/task1/negatives_rows_per_label.csv
+
+8 constant columns: ['Bwd PSH Flags', 'Bwd URG Flags', 'Fwd Avg Bytes/Bulk', 'Fwd Avg Packets/Bulk', 'Fwd Avg Bulk Rate', 'Bwd Avg Bytes/Bulk', 'Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate']
+
+7 identical column pairs:
+   ('Total Fwd Packets', 'Subflow Fwd Packets')
+   ('Total Backward Packets', 'Subflow Bwd Packets')
+   ('Fwd Packet Length Mean', 'Avg Fwd Segment Size')
+   ('Bwd Packet Length Mean', 'Avg Bwd Segment Size')
+   ('Fwd PSH Flags', 'SYN Flag Count')
+   ('Fwd URG Flags', 'CWE Flag Count')
+   ('Fwd Header Length', 'Fwd Header Length.1')
+
+Label strings (repr):
+   'BENIGN'
+   'Bot'
+   'DDoS'
+   'DoS GoldenEye'
+   'DoS Hulk'
+   'DoS Slowhttptest'
+   'DoS slowloris'
+   'FTP-Patator'
+   'Heartbleed'
+   'Infiltration'
+   'PortScan'
+   'SSH-Patator'
+   'Web Attack ï¿½ Brute Force'
+   'Web Attack ï¿½ Sql Injection'
+   'Web Attack ï¿½ XSS'
+Labels with encoding/space problems: ["'Web Attack ï¿½ Brute Force'", "'Web Attack ï¿½ Sql Injection'", "'Web Attack ï¿½ XSS'"]
+Rows affected: 2180
+
+=== AUDIT TABLE ===
+                  Finding                                                                                                                                                     Result                                                          Conclusion
+0                    Size                                                                                                                       2,830,743 rows, 78 features, 8 files                   Large enough; needs float32 and care with memory.
+1           Class balance                                                                                                                                         19.7% attack flows                     Imbalanced: accuracy is misleading, use PR-AUC.
+2        Exact duplicates                                                                                                                                      331,200 rows (11.70%)  Must be removed BEFORE splitting, otherwise copies leak into test.
+3  Conflicting duplicates                                                                                                                                     719 groups, 7,144 rows      Same features, different labels: label noise, must be handled.
+4              NaN values                                                                                                                                                1,358 cells                               Need imputation fitted on train only.
+5         Infinity values                                                                                                                                  4,376 cells in 2,867 rows                                    Need replacement before scaling.
+6    Impossible negatives                                                                                                                                 3,545 values in 2,926 rows                   Invalid values: clip or flag, decision in Task 2.
+7        Constant columns  8: Bwd PSH Flags, Bwd URG Flags, Fwd Avg Bytes/Bulk, Fwd Avg Packets/Bulk, Fwd Avg Bulk Rate, Bwd Avg Bytes/Bulk, Bwd Avg Packets/Bulk, Bwd Avg Bulk Rate                                             No information, remove.
+8       Identical columns                                                                                                                                                    7 pairs                                 Redundant, remove one of each pair.
+9          Label encoding                                                                                                                                3 broken labels, 2,180 rows                                          Repair strings before use.
+[saved] results/task1/audit_table.csv
+[saved] results/task1/summary.json

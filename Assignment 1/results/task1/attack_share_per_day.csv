@@ -1,0 +1,9 @@
+day,rows,attacks,benign,attack_%
+Friday-WorkingHours-Afternoon-DDos,225745,128027,97718,56.71
+Friday-WorkingHours-Afternoon-PortScan,286467,158930,127537,55.48
+Friday-WorkingHours-Morning,191033,1966,189067,1.03
+Monday-WorkingHours,529918,0,529918,0.0
+Thursday-WorkingHours-Afternoon-Infilteration,288602,36,288566,0.01
+Thursday-WorkingHours-Morning-WebAttacks,170366,2180,168186,1.28
+Tuesday-WorkingHours,445909,13835,432074,3.1
+Wednesday-workingHours,692703,252672,440031,36.48
