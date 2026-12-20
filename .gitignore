@@ -1,3 +1,9 @@
 Assignment 1/MachineLearningCVE/
 Assignment 1/MachineLearningCSV.zip
 .venv/
+Assignment 1/CSVs/
+.ipynb_checkpoints/*.parquet
+
+*.parquet
+.ipynb_checkpoints/
+.DS_Store
