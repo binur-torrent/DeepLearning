@@ -1,0 +1,5 @@
+model,C,val_pr_auc,fit_time_sec
+LogisticRegression,10.0,0.9765189543259041,15.0
+LogisticRegression,1.0,0.9762092178274147,10.93
+LogisticRegression,0.1,0.9739294631469677,5.92
+LogisticRegression,0.01,0.9692769364997307,2.78

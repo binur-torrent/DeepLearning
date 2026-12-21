@@ -1,0 +1,6 @@
+model,learning_rate,max_leaf_nodes,max_iter,val_pr_auc,fit_time_sec
+HistGradientBoosting,0.1,63,200,0.9999005484823108,14.34
+HistGradientBoosting,0.1,63,100,0.9999005484823108,14.31
+HistGradientBoosting,0.1,31,100,0.9998751835871125,12.78
+HistGradientBoosting,0.05,63,100,0.9998660916215772,14.79
+HistGradientBoosting,0.05,31,100,0.9997936087754717,11.82
