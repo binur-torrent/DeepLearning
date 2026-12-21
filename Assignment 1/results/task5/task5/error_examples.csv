@@ -1,0 +1,11 @@
+source_row,day,Label,Flow Duration,Total Fwd Packets,Total Backward Packets,Total Length of Fwd Packets,Total Length of Bwd Packets,Init_Win_bytes_forward,Init_Win_bytes_backward,score,outcome
+1854455,Tuesday,SSH-Patator,129.0,1.0,1.0,0.0,0.0,259.0,247.0,0.3416867,FN
+2263670,Wednesday,DoS Hulk,311.0,2.0,0.0,0.0,0.0,251.0,,0.5643961,FN
+2388558,Wednesday,DoS Hulk,913.0,2.0,0.0,0.0,0.0,251.0,,0.66352236,FN
+635884,Friday,Bot,24.0,1.0,1.0,6.0,6.0,237.0,16393.0,0.33865458,FN
+2412738,Wednesday,DoS Hulk,917.0,2.0,0.0,0.0,0.0,251.0,,0.66293174,FN
+1532414,Thursday,BENIGN,6.309088e+07,7.0,0.0,0.0,0.0,29200.0,,0.97659564,FP
+1507086,Thursday,BENIGN,123.0,9.0,0.0,0.0,0.0,385.0,,0.9137706,FP
+1193456,Monday,BENIGN,6.308307e+07,7.0,0.0,0.0,0.0,29200.0,,0.97659373,FP
+2703663,Wednesday,BENIGN,6.5066628e+07,7.0,0.0,0.0,0.0,29200.0,,0.9766713,FP
+524430,Friday,BENIGN,47129.0,2.0,2.0,12.0,0.0,0.0,290.0,0.994521,FP
