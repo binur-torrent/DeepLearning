@@ -3,18 +3,18 @@
   "tune_size": 200000,
   "lr": {
     "best_C": 10.0,
-    "val_pr_auc": 0.9769955680199587,
-    "train_time_sec": 104.82,
-    "inf_time_per_10k_sec": 0.001926
+    "val_pr_auc": 0.976569812450528,
+    "train_time_sec": 24.38,
+    "inf_time_per_10k_sec": 0.000607
   },
   "hgb": {
     "best_params": {
       "learning_rate": 0.1,
       "max_leaf_nodes": 63,
-      "max_iter": 200
+      "max_iter": 100
     },
-    "val_pr_auc": 0.9994857159361499,
-    "train_time_sec": 50.57,
-    "inf_time_per_10k_sec": 0.043462
+    "val_pr_auc": 0.9988995700353663,
+    "train_time_sec": 46.13,
+    "inf_time_per_10k_sec": 0.045175
   }
 }

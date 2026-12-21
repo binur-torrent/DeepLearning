@@ -1,0 +1,37 @@
+{
+  "config": {
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 2048,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 42
+  },
+  "n_params": 17025,
+  "validation": {
+    "seed": 42,
+    "mode": "binary",
+    "best_epoch": 30,
+    "train_time_s": 175.03003820800222,
+    "threshold": 0.8091925382614136,
+    "accuracy": 0.9983175394241438,
+    "pr_auc": 0.9998019534225477,
+    "roc_auc": 0.9999589207069806,
+    "precision": 0.9944675788221297,
+    "recall": 0.9945267416265096,
+    "f1": 0.9944971593444183,
+    "fpr": 0.0009984004122427508,
+    "tn": 279168,
+    "fp": 279,
+    "fn": 276,
+    "tp": 50151,
+    "mean_attack_recall": 0.891086671459877,
+    "bot_recall": 0.9095238095238095
+  },
+  "pos_weight": 5.541642189025879
+}

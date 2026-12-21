@@ -172,8 +172,8 @@ Init_Win_bytes_backward          1441552
 min_seg_size_forward                  35
 [saved] results/task1/negative_values_per_column.csv
 
-Impossible-negative columns: ['Flow Duration', 'Flow Bytes/s', 'Flow Packets/s', 'Flow IAT Mean', 'Flow IAT Max', 'Flow IAT Min', 'Fwd IAT Min', 'Fwd Header Length', 'Bwd Header Length', 'Fwd Header Length.1']
-Negative values in those columns: 3,545 in 2,926 rows
+Impossible-negative columns: ['Flow Duration', 'Flow Bytes/s', 'Flow Packets/s', 'Flow IAT Mean', 'Flow IAT Max', 'Flow IAT Min', 'Fwd IAT Min', 'Fwd Header Length', 'Bwd Header Length', 'Fwd Header Length.1', 'min_seg_size_forward']
+Negative values in those columns: 3,580 in 2,926 rows
 
 === Rows with impossible negatives per day ===
                                                rows
@@ -232,16 +232,17 @@ Labels with encoding/space problems: ["'Web Attack ï¿½ Brute Force'", "'Web A
 Rows affected: 2180
 
 === AUDIT TABLE ===
-                  Finding                                                                                                                                                     Result                                                          Conclusion
-0                    Size                                                                                                                       2,830,743 rows, 78 features, 8 files                   Large enough; needs float32 and care with memory.
-1           Class balance                                                                                                                                         19.7% attack flows                     Imbalanced: accuracy is misleading, use PR-AUC.
-2        Exact duplicates                                                                                                                                      331,200 rows (11.70%)  Must be removed BEFORE splitting, otherwise copies leak into test.
-3  Conflicting duplicates                                                                                                                                     719 groups, 7,144 rows      Same features, different labels: label noise, must be handled.
-4              NaN values                                                                                                                                                1,358 cells                               Need imputation fitted on train only.
-5         Infinity values                                                                                                                                  4,376 cells in 2,867 rows                                    Need replacement before scaling.
-6    Impossible negatives                                                                                                                                 3,545 values in 2,926 rows                   Invalid values: clip or flag, decision in Task 2.
-7        Constant columns  8: Bwd PSH Flags, Bwd URG Flags, Fwd Avg Bytes/Bulk, Fwd Avg Packets/Bulk, Fwd Avg Bulk Rate, Bwd Avg Bytes/Bulk, Bwd Avg Packets/Bulk, Bwd Avg Bulk Rate                                             No information, remove.
-8       Identical columns                                                                                                                                                    7 pairs                                 Redundant, remove one of each pair.
-9          Label encoding                                                                                                                                3 broken labels, 2,180 rows                                          Repair strings before use.
+                   Finding                                                                                                                                                     Result                                                          Conclusion
+0                     Size                                                                                                                       2,830,743 rows, 78 features, 8 files                   Large enough; needs float32 and care with memory.
+1            Class balance                                                                                                                                         19.7% attack flows                     Imbalanced: accuracy is misleading, use PR-AUC.
+2         Exact duplicates                                                                                                                                      331,200 rows (11.70%)  Must be removed BEFORE splitting, otherwise copies leak into test.
+3   Conflicting duplicates                                                                                                                                     719 groups, 7,144 rows      Same features, different labels: label noise, must be handled.
+4               NaN values                                                                                                                                                1,358 cells                               Need imputation fitted on train only.
+5          Infinity values                                                                                                                                  4,376 cells in 2,867 rows                                    Need replacement before scaling.
+6     Impossible negatives                                                                                                                                 3,580 values in 2,926 rows                   Invalid values: clip or flag, decision in Task 2.
+7          Missing windows                                                                                                                                  2,442,741 sentinel values         Flag missing TCP windows and impute using training medians.
+8         Constant columns  8: Bwd PSH Flags, Bwd URG Flags, Fwd Avg Bytes/Bulk, Fwd Avg Packets/Bulk, Fwd Avg Bulk Rate, Bwd Avg Bytes/Bulk, Bwd Avg Packets/Bulk, Bwd Avg Bulk Rate                                             No information, remove.
+9        Identical columns                                                                                                                                                    7 pairs                                 Redundant, remove one of each pair.
+10          Label encoding                                                                                                                                3 broken labels, 2,180 rows                                          Repair strings before use.
 [saved] results/task1/audit_table.csv
 [saved] results/task1/summary.json

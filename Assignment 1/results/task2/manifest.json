@@ -1,5 +1,27 @@
 {
   "seed": 42,
+  "split": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "csv_order": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "indices_file": "split_indices.npz",
+  "indices_relative_to": "cleaned_data.parquet (iloc)",
+  "processed_matching_rows": {
+    "val_in_train": 162,
+    "test_in_train": 161,
+    "test_in_val": 65
+  },
   "feature_cols": [
     "Flow Duration",
     "Total Fwd Packets",

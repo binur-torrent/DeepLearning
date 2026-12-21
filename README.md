@@ -27,3 +27,7 @@ The project aims to apply deep learning techniques to solve a selected problems 
 ---
 
 _Astana IT University — CS-2427_
+
+## Assignment 1
+
+See the [six notebooks, setup and execution order](Assignment%201/README.md).

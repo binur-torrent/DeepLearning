@@ -11,3 +11,10 @@ Assignment 1/CSVs/
 *.npy
 *.parquet
 *.joblib
+
+__pycache__/
+Assignment 1/**/*.pt
+Assignment 1/**/*.npz
+Assignment 1/results/task5/error_examples.csv
+Assignment 1/experiments/
+

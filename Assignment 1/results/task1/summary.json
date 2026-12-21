@@ -8,7 +8,7 @@
   "nan_cells": 1358,
   "inf_cells": 4376,
   "rows_with_nan_or_inf": 2867,
-  "impossible_negative_values": 3545,
+  "impossible_negative_values": 3580,
   "rows_with_impossible_negatives": 2926,
   "impossible_negative_columns": [
     "Flow Duration",
@@ -20,7 +20,8 @@
     "Fwd IAT Min",
     "Fwd Header Length",
     "Bwd Header Length",
-    "Fwd Header Length.1"
+    "Fwd Header Length.1",
+    "min_seg_size_forward"
   ],
   "constant_columns": [
     "Bwd PSH Flags",
