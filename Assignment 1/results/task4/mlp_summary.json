@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "best_seed": 42,
+  "val_pr_auc_mean": 0.9995172758014101,
+  "val_pr_auc_std": 6.400571644248482e-06,
+  "params": 16641,
+  "pos_weight": 5.541642409433762,
+  "mean_train_time_sec": 348.0233333333333,
+  "mean_inf_time_per_10k_sec": 0.09694666666666667
+}
