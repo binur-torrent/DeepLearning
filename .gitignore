@@ -18,3 +18,6 @@ Assignment 1/**/*.npz
 Assignment 1/results/task5/error_examples.csv
 Assignment 1/experiments/
 
+
+Assignment2/data/
+.venv/
